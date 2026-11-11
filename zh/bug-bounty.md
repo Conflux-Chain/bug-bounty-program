@@ -84,7 +84,7 @@
 ## 参与指南
 
 合规性: 请确保您的研究和提交遵循法律规定和道德标准。禁止针对进行任何破坏性测试或攻击。
-尽责提交: 在发现漏洞后，请第一时间通过官方邮箱与我们取得联系并报告漏洞信息; 包含漏洞描述、漏洞PoC及 修复建议。
+尽责提交: 在发现漏洞后，请第一时间通过 GitHub 私密漏洞报告（Privately reporting a security vulnerability）向我们报告漏洞信息; 包含漏洞描述、漏洞PoC及修复建议。
 
 ### Bug PoC
 
@@ -92,8 +92,23 @@ Bug PoC 详情, 请参看[漏洞PoC指南及规则](./bug-poc.md)
 
 ### 参与方式
 
-1. 通过电子邮件提交漏洞报告, 请发送至: build@confluxnetwork.org
-2. 在本 Github Repo 中创建 Issue, 并描述漏洞细节
+通过 GitHub 私密漏洞报告（[Privately reporting a security vulnerability](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately)）提交漏洞报告。为了让报告直达对应代码的维护者, 请提交到相应项目自己的仓库:
+
+| 项目 | 提交到 |
+|---|---|
+| Conflux-Rust（节点） | [conflux-rust](https://github.com/Conflux-Chain/conflux-rust/security/advisories/new)（有效性标准见[说明](../conflux-rust-note.md)） |
+| JavaScript SDK | [js-conflux-sdk](https://github.com/Conflux-Chain/js-conflux-sdk/security/advisories/new) |
+| Python / Java / Go SDK、Fluent Wallet、ConfluxScan、Confura Service、ConfluxHub 及其他范围内项目 | [bug-bounty-program](https://github.com/Conflux-Chain/bug-bounty-program/security/advisories/new)（本仓库） |
+
+提交流程:
+
+1. 点击上表中对应项目的 **Report a vulnerability** 链接（也可从对应仓库的 **Security** 标签页进入）
+2. 在报告表单中填写漏洞描述、严重程度、漏洞 PoC 及修复建议
+3. 提交后, GitHub 会创建一个私密的 Security Advisory, 仅您和 Conflux 维护者可见, 后续沟通将在该私密报告中进行
+
+如果不确定应该提交到哪里, 直接报告到 [bug-bounty-program](https://github.com/Conflux-Chain/bug-bounty-program/security/advisories/new), 我们会在内部转给对应的维护者。
+
+请勿通过公开 Issue 或其他公开渠道披露漏洞。
 
 ## 奖励发放
 

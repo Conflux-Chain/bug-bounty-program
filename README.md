@@ -98,7 +98,7 @@ Examples:
 
 ### Responsible Submission
 
-After discovering a vulnerability, please contact us and report the vulnerability information as soon as possible via the official email; include a vulnerability description, vulnerability PoC, and repair suggestions.
+After discovering a vulnerability, please report the vulnerability information to us as soon as possible via GitHub's private vulnerability reporting (see [Participation Methods](#participation-methods)); include a vulnerability description, vulnerability PoC, and repair suggestions.
 
 ### Bug PoC
 
@@ -112,7 +112,23 @@ Security researchers who fall under any of the following are ineligible for a re
 
 ### Participation Methods
 
-- Send issue detail and PoC to `build@confluxnetwork.org`
+Vulnerabilities are reported through GitHub's private vulnerability reporting ([Privately reporting a security vulnerability](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately)). To keep reports with the maintainers of the affected code, please submit to the repository of the corresponding project:
+
+| Project | Report to |
+|---|---|
+| Conflux-Rust (node) | [conflux-rust](https://github.com/Conflux-Chain/conflux-rust/security/advisories/new) (see [note](./conflux-rust-note.md) for validity criteria) |
+| JavaScript SDK | [js-conflux-sdk](https://github.com/Conflux-Chain/js-conflux-sdk/security/advisories/new) |
+| Python / Java / Go SDK, Fluent Wallet, ConfluxScan, Confura Service, ConfluxHub, and any other project in scope | [bug-bounty-program](https://github.com/Conflux-Chain/bug-bounty-program/security/advisories/new) (this repository) |
+
+How to submit:
+
+1. Follow the **Report a vulnerability** link for the corresponding project above (also reachable from that repository's **Security** tab)
+2. Fill in the report form with the vulnerability description, severity, PoC, and repair suggestions
+3. Once submitted, GitHub creates a private security advisory visible only to you and the Conflux maintainers; all further discussion takes place privately there
+
+If you are not sure where to file a report, just submit it to [bug-bounty-program](https://github.com/Conflux-Chain/bug-bounty-program/security/advisories/new); we will route it to the right maintainers internally.
+
+Please do not open a public issue or disclose the vulnerability through any other public channel.
 
 ### Contact Us
 
