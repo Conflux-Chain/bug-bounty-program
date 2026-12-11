@@ -38,7 +38,7 @@ Description: These issues do not directly impact system security but help improv
 
 Reward: 10 - 100 USD
 
-> With AI-assisted code review, the cost of finding informational issues has dropped sharply, and we now receive many reports of this kind. The Informational range therefore starts at 10 USD; the amount within the range depends on how useful the report is (clarity, accuracy, and whether a fix is suggested).
+> With AI-assisted code review, the cost of finding informational issues has dropped sharply, and we now receive many reports of this kind. The Informational range therefore starts at 10 USD; the amount within the range depends on how useful the report is (clarity, accuracy, and whether a fix is suggested). This range applies to all reports whose reward has not yet been paid when this change takes effect, including reports submitted earlier.
 
 Examples:
 
