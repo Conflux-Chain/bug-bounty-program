@@ -36,7 +36,9 @@ We categorize the bounties into five levels based on the severity and impact ran
 
 Description: These issues do not directly impact system security but help improve the overall security and robustness of the system.
 
-Reward: 50 - 100 USD
+Reward: 10 - 100 USD
+
+> With AI-assisted code review, the cost of finding informational issues has dropped sharply, and we now receive many reports of this kind. The Informational range therefore starts at 10 USD; the amount within the range depends on how useful the report is (clarity, accuracy, and whether a fix is suggested).
 
 Examples:
 
