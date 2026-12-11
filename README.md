@@ -36,9 +36,9 @@ We categorize the bounties into five levels based on the severity and impact ran
 
 Description: These issues do not directly impact system security but help improve the overall security and robustness of the system.
 
-Reward: 10 - 100 USD
+Reward: 1 - 50 USD
 
-> With AI-assisted code review, the cost of finding informational issues has dropped sharply, and we now receive many reports of this kind. The Informational range therefore starts at 10 USD; the amount within the range depends on how useful the report is (clarity, accuracy, and whether a fix is suggested). This range applies to all reports whose reward has not yet been paid when this change takes effect, including reports submitted earlier.
+> With AI-assisted code review, the cost of finding informational issues has dropped sharply, and we now receive many reports of this kind. The Informational range is therefore 1 - 50 USD, and the Low range starts at 50 USD; the amount within the range depends on how useful the report is (clarity, accuracy, and whether a fix is suggested). These ranges apply to all reports whose reward has not yet been paid when this change takes effect, including reports submitted earlier.
 
 Examples:
 
@@ -49,7 +49,7 @@ Examples:
 
 Description: These vulnerabilities have a minor impact on system security but still need to be fixed to prevent possible future exploitation, such as information leakage, minor configuration errors, etc.
 
-Reward: 100 - 200 USD
+Reward: 50 - 200 USD
 
 Examples:
 
