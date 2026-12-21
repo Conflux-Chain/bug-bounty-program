@@ -104,6 +104,12 @@ Examples:
 
 After discovering a vulnerability, please report the vulnerability information to us as soon as possible via GitHub's private vulnerability reporting (see [Participation Methods](#participation-methods)); include a vulnerability description, vulnerability PoC, and repair suggestions.
 
+### One Issue per Report
+
+Please report one issue at a time, especially if you contact us by email. If you have found several issues, send a separate report or a separate email for each one, with its own description, PoC, and repair suggestion.
+
+A report that combines several issues takes longer to handle: we have to split it up, pass each part to the right maintainers, and finish evaluating all of them before we can reply. Issues that share the same root cause can stay in one report.
+
 ### Bug PoC
 
 For Bug PoC details, please refer to [Vulnerability PoC Guide and Rules](./bug-poc.md)
