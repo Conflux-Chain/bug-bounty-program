@@ -36,9 +36,11 @@ We categorize the bounties into five levels based on the severity and impact ran
 
 Description: These issues do not directly impact system security but help improve the overall security and robustness of the system.
 
-Reward: 1 - 50 USD
+Reward: None
 
-> With AI-assisted code review, the cost of finding informational issues has dropped sharply, and we now receive many reports of this kind. The Informational range is therefore 1 - 50 USD, and the Low range starts at 50 USD; the amount within the range depends on how useful the report is (clarity, accuracy, and whether a fix is suggested). These ranges apply to all reports whose reward has not yet been paid when this change takes effect, including reports submitted earlier.
+> With AI-assisted code review, the cost of finding informational issues has dropped sharply, and we now receive many reports of this kind. Informational findings submitted on or after December 22, 2026 are therefore not eligible for a reward. You are still welcome to report them, and we will use them to improve the system. Informational reports submitted before that date and not yet paid remain eligible for 1 - 50 USD, depending on how useful the report is (clarity, accuracy, and whether a fix is suggested).
+>
+> The severity level is determined by our evaluation of the actual impact, not by the severity stated in the report.
 
 Examples:
 
@@ -49,7 +51,7 @@ Examples:
 
 Description: These vulnerabilities have a minor impact on system security but still need to be fixed to prevent possible future exploitation, such as information leakage, minor configuration errors, etc.
 
-Reward: 50 - 200 USD
+Reward: 10 - 200 USD (this range also applies to earlier reports whose reward has not yet been paid)
 
 Examples:
 
