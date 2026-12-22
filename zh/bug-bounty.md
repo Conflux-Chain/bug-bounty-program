@@ -92,9 +92,19 @@
 
 ### 一次只提交一个问题
 
-建议每次只提交一个问题, 通过邮件反馈时尤其如此。如果发现了多个问题, 请分别提交报告或分别发送邮件, 每份都包含各自的漏洞描述、漏洞 PoC 及修复建议。
+建议每次只提交一个问题。如果发现了多个问题, 请分别提交报告, 每份都包含各自的漏洞描述、漏洞 PoC 及修复建议。
 
 把多个问题合并在一份报告里会拖慢处理: 我们需要先拆分, 再转给各自的维护者, 并等全部评估完才能回复。根因相同的问题可以放在同一份报告中。
+
+### 报告质量要求
+
+以下规则适用于本节发布之后提交的报告。
+
+- 每份报告都必须包含您亲自运行过的 PoC、受影响的版本或 commit, 以及实际影响。缺少任何一项, 我们可能直接关闭报告。
+- 低（Low）级问题只有在报告证明了可复现的实际影响时才发放奖励。仅在理论上成立的问题按信息级处理。
+- 多人报告同一问题时, 只有首个有效报告可获得奖励。根因相同的问题按一个问题计算。
+- 可以使用 AI 工具, 但提交前必须亲自验证结果。
+- 内容编造或 PoC 无法运行的报告会被关闭。多次提交此类报告的人可能会被封禁, 并失去获得奖励的资格。
 
 ### Bug PoC
 
@@ -107,8 +117,10 @@ Bug PoC 详情, 请参看[漏洞PoC指南及规则](./bug-poc.md)
 | 项目 | 提交到 |
 |---|---|
 | Conflux-Rust（节点） | [conflux-rust](https://github.com/Conflux-Chain/conflux-rust/security/advisories/new)（有效性标准见[说明](../conflux-rust-note.md)） |
-| JavaScript SDK | [js-conflux-sdk](https://github.com/Conflux-Chain/js-conflux-sdk/security/advisories/new) |
-| Python / Java / Go SDK、Fluent Wallet、ConfluxScan、Confura Service、ConfluxHub 及其他范围内项目 | [bug-bounty-program](https://github.com/Conflux-Chain/bug-bounty-program/security/advisories/new)（本仓库） |
+| SDK（JavaScript / Python / Java / Go） | [js-conflux-sdk](https://github.com/Conflux-Chain/js-conflux-sdk/security/advisories/new) |
+| ConfluxScan、Confura Service | [confura](https://github.com/Conflux-Chain/confura/security/advisories/new) |
+| Fluent Wallet | [helios](https://github.com/Conflux-Chain/helios/security/advisories/new) |
+| ConfluxHub 及其他范围内项目 | [bug-bounty-program](https://github.com/Conflux-Chain/bug-bounty-program/security/advisories/new)（本仓库） |
 
 提交流程:
 
@@ -118,13 +130,27 @@ Bug PoC 详情, 请参看[漏洞PoC指南及规则](./bug-poc.md)
 
 如果不确定应该提交到哪里, 直接报告到 [bug-bounty-program](https://github.com/Conflux-Chain/bug-bounty-program/security/advisories/new), 我们会在内部转给对应的维护者。
 
-请勿通过公开 Issue 或其他公开渠道披露漏洞。
+在[漏洞公开](#漏洞公开)一节约定的日期之前, 请勿通过公开 Issue 或其他公开渠道披露漏洞。
+
+### 响应时间
+
+我们力争在 3 个工作日内确认收到报告, 并在 14 天内给出初步定级。如需跟进, 请在原报告中留言。
+
+### 联系我们
+
+如对本计划有疑问, 请发送邮件至 build@confluxnetwork.org。我们不通过邮件接收漏洞报告; 如果您无法使用 GitHub, 可以用邮件提交, 并请在邮件中说明。
 
 ## 奖励发放
 
 评估：我们将根据漏洞模块的重要性, 实际影响和发现难度进行评估, 并确定奖励等级。
 发放：奖励将在漏洞确认并修复后，通过加密货币或其他合适的方式发放。
-公开：在漏洞修复后，我们将公开漏洞细节和修复方案，感谢您的贡献。
+
+## 漏洞公开
+
+- 修复版本发布后, 我们会通过 GitHub Security Advisory 公开漏洞细节和修复方案, 并在适当时申请 CVE。
+- 节点漏洞会等主要节点完成升级后再公开细节。
+- 对于已确认的漏洞, 我们力争在收到报告后 90 天内公开。如果修复或升级需要更长时间, 我们会与报告者商定新的日期。
+- 我们会在公告中为报告者署名, 报告者希望匿名的除外。
 
 ## Bug Bounties 的重要性
 

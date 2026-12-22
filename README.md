@@ -106,9 +106,19 @@ After discovering a vulnerability, please report the vulnerability information t
 
 ### One Issue per Report
 
-Please report one issue at a time, especially if you contact us by email. If you have found several issues, send a separate report or a separate email for each one, with its own description, PoC, and repair suggestion.
+Please report one issue at a time. If you have found several issues, send a separate report for each one, with its own description, PoC, and repair suggestion.
 
 A report that combines several issues takes longer to handle: we have to split it up, pass each part to the right maintainers, and finish evaluating all of them before we can reply. Issues that share the same root cause can stay in one report.
+
+### Report Quality
+
+These rules apply to reports submitted after this section was published.
+
+- Every report must include a PoC that you have run yourself, the affected version or commit, and the actual impact. We may close reports that lack any of these.
+- Low severity findings are rewarded only if the report demonstrates a reproducible, real impact. Theoretical issues are treated as informational.
+- If several people report the same issue, only the first valid report is eligible for a reward. Findings with the same root cause count as one issue.
+- You may use AI tools, but you must verify the result yourself before submitting.
+- We close reports with fabricated content or a PoC that does not work. Reporters who repeatedly submit such reports may be blocked and lose eligibility for rewards.
 
 ### Bug PoC
 
@@ -127,8 +137,10 @@ Vulnerabilities are reported through GitHub's private vulnerability reporting ([
 | Project | Report to |
 |---|---|
 | Conflux-Rust (node) | [conflux-rust](https://github.com/Conflux-Chain/conflux-rust/security/advisories/new) (see [note](./conflux-rust-note.md) for validity criteria) |
-| JavaScript SDK | [js-conflux-sdk](https://github.com/Conflux-Chain/js-conflux-sdk/security/advisories/new) |
-| Python / Java / Go SDK, Fluent Wallet, ConfluxScan, Confura Service, ConfluxHub, and any other project in scope | [bug-bounty-program](https://github.com/Conflux-Chain/bug-bounty-program/security/advisories/new) (this repository) |
+| SDKs (JavaScript / Python / Java / Go) | [js-conflux-sdk](https://github.com/Conflux-Chain/js-conflux-sdk/security/advisories/new) |
+| ConfluxScan, Confura Service | [confura](https://github.com/Conflux-Chain/confura/security/advisories/new) |
+| Fluent Wallet | [helios](https://github.com/Conflux-Chain/helios/security/advisories/new) |
+| ConfluxHub and any other project in scope | [bug-bounty-program](https://github.com/Conflux-Chain/bug-bounty-program/security/advisories/new) (this repository) |
 
 How to submit:
 
@@ -138,17 +150,27 @@ How to submit:
 
 If you are not sure where to file a report, just submit it to [bug-bounty-program](https://github.com/Conflux-Chain/bug-bounty-program/security/advisories/new); we will route it to the right maintainers internally.
 
-Please do not open a public issue or disclose the vulnerability through any other public channel.
+Please do not open a public issue or disclose the vulnerability through any other public channel before the date agreed under [Disclosure](#disclosure).
+
+### Response Time
+
+We aim to confirm receipt within 3 business days and to give an initial severity assessment within 14 days. Please keep follow-up questions in the original report.
 
 ### Contact Us
 
-If have any problems contact us through email: build@confluxnetwork.org
+If you have questions about the program, email build@confluxnetwork.org. We do not accept vulnerability reports by email unless you are unable to use GitHub; in that case, please say so in your email.
 
 ## Bounty Issuance
 
 - Evaluation: We will evaluate based on the importance of the vulnerability module, actual impact, and discovery difficulty, and determine the bounty level.
 - Issuance: Rewards will be issued after the vulnerability is confirmed and fixed, through cryptocurrency or other appropriate means.
-- Disclosure: After the vulnerability is fixed, we will disclose the vulnerability details and the repair plan, and thank you for your contribution.
+
+## Disclosure
+
+- After a fix is released, we publish the vulnerability details and the fix in a GitHub Security Advisory, and request a CVE where appropriate.
+- For node vulnerabilities, we publish the details only after the major nodes have upgraded.
+- We aim to disclose confirmed vulnerabilities within 90 days of the report. If a fix or upgrade needs longer, we will agree on a new date with the reporter.
+- We credit the reporter in the advisory unless they prefer to stay anonymous.
 
 ## Importance of Bug Bounties
 
