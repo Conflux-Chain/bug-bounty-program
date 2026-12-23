@@ -132,7 +132,9 @@ Security researchers who fall under any of the following are ineligible for a re
 
 ### Participation Methods
 
-Vulnerabilities are reported through GitHub's private vulnerability reporting ([Privately reporting a security vulnerability](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately)). To keep reports with the maintainers of the affected code, please submit to the repository of the corresponding project:
+> **Upcoming change:** We will launch a new submission platform, [bounty.conflux123.xyz](https://bounty.conflux123.xyz/), after the New Year. Until then, please keep reporting through GitHub. Once it is live, all new reports must be submitted there. Reports submitted before the launch will still be processed; reports submitted through the old channels (GitHub or email) after the launch will not. We will publish the launch date here.
+
+Vulnerabilities are reported only through GitHub's private vulnerability reporting ([Privately reporting a security vulnerability](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately)). To keep reports with the maintainers of the affected code, please submit to the repository of the corresponding project:
 
 | Project | Report to |
 |---|---|
@@ -158,7 +160,7 @@ We aim to confirm receipt within 3 business days and to give an initial severity
 
 ### Contact Us
 
-If you have questions about the program, email build@confluxnetwork.org. We do not accept vulnerability reports by email unless you are unable to use GitHub; in that case, please say so in your email.
+If you have questions about the program, email build@confluxnetwork.org. Please submit vulnerability reports through GitHub, not by email.
 
 ## Bounty Issuance
 

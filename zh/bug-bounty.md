@@ -112,7 +112,9 @@ Bug PoC 详情, 请参看[漏洞PoC指南及规则](./bug-poc.md)
 
 ### 参与方式
 
-通过 GitHub 私密漏洞报告（[Privately reporting a security vulnerability](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately)）提交漏洞报告。为了让报告直达对应代码的维护者, 请提交到相应项目自己的仓库:
+> **变更预告：** 新年之后我们将启用新的提交平台 [bounty.conflux123.xyz](https://bounty.conflux123.xyz/), 在此之前请继续通过 GitHub 提交。平台上线后, 所有新报告都必须通过新平台提交。上线之前提交的报告仍会继续处理; 上线之后再通过旧渠道（GitHub 或邮件）提交的报告, 一律不再处理。上线日期会在这里公布。
+
+目前仅通过 GitHub 私密漏洞报告（[Privately reporting a security vulnerability](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately)）提交漏洞报告。为了让报告直达对应代码的维护者, 请提交到相应项目自己的仓库:
 
 | 项目 | 提交到 |
 |---|---|
@@ -138,7 +140,7 @@ Bug PoC 详情, 请参看[漏洞PoC指南及规则](./bug-poc.md)
 
 ### 联系我们
 
-如对本计划有疑问, 请发送邮件至 build@confluxnetwork.org。我们不通过邮件接收漏洞报告; 如果您无法使用 GitHub, 可以用邮件提交, 并请在邮件中说明。
+如对本计划有疑问, 请发送邮件至 build@confluxnetwork.org。漏洞报告请通过 GitHub 提交, 不要发送邮件。
 
 ## 奖励发放
 
