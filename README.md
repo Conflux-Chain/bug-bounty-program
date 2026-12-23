@@ -132,7 +132,7 @@ Security researchers who fall under any of the following are ineligible for a re
 
 ### Participation Methods
 
-> **Upcoming change:** We will launch a new submission platform, [bounty.conflux123.xyz](https://bounty.conflux123.xyz/), after the New Year. Until then, please keep reporting through GitHub. Once it is live, all new reports must be submitted there. Reports submitted before the launch will still be processed; reports submitted through the old channels (GitHub or email) after the launch will not. We will publish the launch date here.
+> **Upcoming change:** Our new submission platform, [bounty.conflux123.xyz](https://bounty.conflux123.xyz/), officially takes effect on January 1, 2027. Until then, please keep reporting through GitHub. From that date, all new reports must be submitted on the new platform. Reports submitted before January 1, 2027 will still be processed; reports submitted through the old channels (GitHub or email) on or after that date will not.
 
 Vulnerabilities are reported only through GitHub's private vulnerability reporting ([Privately reporting a security vulnerability](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately)). To keep reports with the maintainers of the affected code, please submit to the repository of the corresponding project:
 
