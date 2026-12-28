@@ -170,7 +170,8 @@ If you have questions about the program, email build@confluxnetwork.org. Please 
 ## Disclosure
 
 - After a fix is released, we publish the vulnerability details and the fix in a GitHub Security Advisory, and request a CVE where appropriate.
-- For node vulnerabilities, we publish the details only after the major nodes have upgraded.
+- We may publish issues that do not affect the security of funds before a fix is released. Reporters should still wait for us to publish first.
+- For node vulnerabilities, we publish the details only after the major nodes have upgraded, whether or not funds are affected.
 - We aim to disclose confirmed vulnerabilities within 90 days of the report. If a fix or upgrade needs longer, we will agree on a new date with the reporter.
 - We credit the reporter in the advisory unless they prefer to stay anonymous.
 
